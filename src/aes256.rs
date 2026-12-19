@@ -3,7 +3,7 @@
 //
 // Code licensed under GNU GPL v3
 
-//! Pure `no_std` implementation of AES-256 (FIPS 197) and XTS-AES-256 (IEEE 1619)
+//! Pure `no_std` implementation of AES-256 (FIPS 197) and XTS-AES-256 (IEEE 1619 Bhuvan Varient)
 //! for 512-byte disk sectors.
 
 const SBOX: [u8; 256] = [
