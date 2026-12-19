@@ -1,0 +1,15 @@
+[package]
+name = "orbit"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-only"
+
+[dependencies]
+one-shot-mutex = "0.2.1"
+sel4 = { path = "../rust-sel4/crates/sel4" }
+sel4-immediate-sync-once-cell = { path = "../rust-sel4/crates/sel4-immediate-sync-once-cell" }
+sel4-root-task = { path = "../rust-sel4/crates/sel4-root-task" }
+sel4-virtio-hal-impl = { path = "../rust-sel4/crates/drivers/virtio/hal-impl" }
+virtio-drivers = { version = "0.13.0", default-features = false }
+
+[workspace]
