@@ -7,8 +7,13 @@ let package = Package(
         .executable(name: "orbit", targets: ["orbit"]),
     ],
     targets: [
+        .target(
+            name: "COrbitShims",
+            path: "csrc"
+        ),
         .executableTarget(
             name: "orbit",
+            dependencies: ["COrbitShims"],
             path: "src",
             swiftSettings: [
                 .enableUpcomingFeature("ApproachableConcurrency"),
